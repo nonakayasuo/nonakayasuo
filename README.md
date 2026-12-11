@@ -3,7 +3,10 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=A9FEF7&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+nonakayasuo+%F0%9F%91%8B;Full+Stack+Developer+%F0%9F%9A%80;AI+Engineer+%E2%9C%A8;Always+Learning+New+Things+%F0%9F%93%9A" alt="Typing SVG" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/typing-dark.svg" />
+    <img alt="Hey there! I'm nonakayasuo / Full Stack Developer / AI Engineer / Always Learning New Things" src="./assets/typing-light.svg" />
+  </picture>
 </div>
 
 ![profile-views-counter](https://komarev.com/ghpvc/?username=nonakayasuo&color=green)
@@ -18,44 +21,12 @@
 
 # 🚀 スキル概要
 
-<table align="center">
-<tr>
-<td width="50%" align="center" valign="top">
-
-### 💻 **プログラミング言語**
-
-<img src="https://skillicons.dev/icons?i=py,ts,js,dart,php,ruby" />
-
-### 🎨 **フロントエンド**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxtjs,html,css,sass,tailwind" />
-
-### ⚙️ **バックエンド**
-
-<img src="https://skillicons.dev/icons?i=fastapi,flask,rails,laravel" />
-
-</td>
-<td width="50%" align="center" valign="top">
-
-### ☁️ **クラウド & インフラ**
-
-<img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,terraform" />
-
-### 🗄️ **データベース**
-
-<img src="https://skillicons.dev/icons?i=mysql,postgresql,firebase" />
-
-### 🔧 **開発ツール & その他**
-
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,figma" />
-
-</td>
-</tr>
-</table>
-
-### 🤖 **AI・機械学習関連**
-
-<img src="https://skillicons.dev/icons?i=python" /> LangChain, LangGraph, LangSmith, OpenAI API, Azure OpenAI API, Claude Code, MCP, Cursor
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-ja-dark.svg" />
+    <img alt="スキル: Python, TypeScript, React, Next.js, FastAPI, Rails, Google Cloud, Docker, LangChain, Claude Code, MCP など" src="./assets/skills-ja-light.svg" />
+  </picture>
+</div>
 
 # 💼 職務経歴書
 
@@ -74,19 +45,23 @@
 
 # 📊 GitHub Analytics
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=nonakayasuo&theme=onedark&border_radius=10&mode=weekly)](https://git.io/streak-stats)
-
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nonakayasuo&custom_title=nonakayasuo's%20GitHub%20Activity%20Graph&bg_color=0d1117&color=58a6ff&line=58a6ff&point=58a6ff&area=true&hide_border=true" alt="GitHub Activity Graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/output/stats-ja-dark.svg" />
+    <img alt="GitHub の記録" src="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/output/stats-ja-light.svg" width="49%" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/output/langs-ja-dark.svg" />
+    <img alt="よく書く言語" src="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/output/langs-ja-light.svg" width="49%" />
+  </picture>
 </div>
 
-# 📈 GitHub Readme Stats
-
-[![nonakayasuo's GitHub stats](https://github-readme-stats.vercel.app/api?username=nonakayasuo&show_icons=true&theme=onedark)](https://github.com/anuraghazra/github-readme-stats)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nonakayasuo&langs_count=8&hide=html,css&theme=onedark)](https://github.com/anuraghazra/github-readme-stats)
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=nonakayasuo&theme=onedark&column=7&margin-w=15&margin-h=15&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C)](https://github.com/ryo-ma/github-profile-trophy)
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/output/activity-ja-dark.svg" />
+    <img alt="この 1 年の活動" src="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/output/activity-ja-light.svg" />
+  </picture>
+</div>
 
 # 🎵 Spotify Playing
 
