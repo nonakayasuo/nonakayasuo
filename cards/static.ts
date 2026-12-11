@@ -211,3 +211,39 @@ ${cursor}
 </svg>
 `;
 }
+
+// 上下の帯。サイトと同じく、上は子持ち罫だけ、下は青海波の帯を子持ち罫と細い罫で挟む。
+// どちらも太いほうの罫を本文に向ける
+const seigaihaStroke = { light: "#cfc6b3", dark: "#3d3934" } as const;
+
+export function bandCard(kind: "header" | "footer", mode: "light" | "dark", p: Palette) {
+  const w = 900;
+  if (kind === "header") {
+    const h = 14;
+    return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="presentation">
+<rect width="${w}" height="${h}" fill="${p.paper}"/>
+<rect y="${h - 6}" width="${w}" height="1" fill="${p.ink}"/>
+<rect y="${h - 3}" width="${w}" height="3" fill="${p.ink}"/>
+</svg>
+`;
+  }
+  const h = 40;
+  const top = 6; // 太 3px＋アキ 2px＋細 1px
+  const band = h - top - 1;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="presentation">
+<defs>
+<g id="s"><circle r="19.5" fill="${p.paper}"/><circle r="14.5"/><circle r="9.5"/><circle r="4.5"/></g>
+<pattern id="seigaiha" width="40" height="20" patternUnits="userSpaceOnUse" y="${top}">
+<g fill="none" stroke="${seigaihaStroke[mode]}" stroke-width="1">
+<use href="#s" x="20" y="-10"/><use href="#s" x="0" y="0"/><use href="#s" x="40" y="0"/><use href="#s" x="20" y="10"/><use href="#s" x="0" y="20"/><use href="#s" x="40" y="20"/><use href="#s" x="20" y="30"/>
+</g>
+</pattern>
+</defs>
+<rect width="${w}" height="${h}" fill="${p.paper}"/>
+<rect y="${top}" width="${w}" height="${band}" fill="url(#seigaiha)"/>
+<rect y="0" width="${w}" height="3" fill="${p.ink}"/>
+<rect y="5" width="${w}" height="1" fill="${p.ink}"/>
+<rect y="${h - 1}" width="${w}" height="1" fill="${p.ink}"/>
+</svg>
+`;
+}
