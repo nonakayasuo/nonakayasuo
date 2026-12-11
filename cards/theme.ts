@@ -58,7 +58,7 @@ export function headingRule(x: number, y: number, w: number, p: Palette) {
   ].join("");
 }
 
-// 札の外枠（紙の地＋上に子持ち罫）。箱にはせず、下と左右は開けておく
+// 札の外枠（紙の地＋上に子持ち罫）。箱にはせず、下と左右は開けておく。title が空なら題を書かない
 export function frame(opts: {
   w: number;
   h: number;
@@ -73,7 +73,7 @@ export function frame(opts: {
 <title>${esc(label)}</title>
 <rect width="${w}" height="${h}" fill="${p.paper}"/>
 ${komochi(pad, 18, w - pad * 2, p)}
-<text x="${pad}" y="54" font-family="${fontDisplay}" font-size="20" font-weight="600" fill="${p.ink}" letter-spacing="0.06em">${esc(title)}</text>
+${title ? `<text x="${pad}" y="54" font-family="${fontDisplay}" font-size="20" font-weight="600" fill="${p.ink}" letter-spacing="0.06em">${esc(title)}</text>` : ""}
 ${body}
 </svg>
 `;
