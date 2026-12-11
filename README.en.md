@@ -10,7 +10,12 @@ English | [日本語](README.md)
 
 # 🚀 My Skill
 
-<img alt="my skills" src="https://skillicons.dev/icons?theme=light&perline=8&i=py,rails,ts,js,html,css,react,nextjs,gatsbyjs,vue,nuxtjs,pinia,php,laravel,sass,tailwind,vite,webpack,mysql,postgres,firebase,docker,kubernetes,aws,gcp,git,github,githubactions,sentry,figma,wordpress" />
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-en-dark.svg" />
+    <img alt="Skills: Python, TypeScript, React, Next.js, FastAPI, Rails, Google Cloud, Docker, LangChain, Claude Code, MCP and more" src="./assets/skills-en-light.svg" />
+  </picture>
+</div>
 
 # 💼 My Resume
 
@@ -27,10 +32,22 @@ English | [日本語](README.md)
 - [Linkedin](https://www.linkedin.com/in/yasuo-nonaka/)
 - [Wantedly](https://www.wantedly.com/id/yasuo_nonaka_c)
 
-# GitHub Readme Stats
+# 📊 GitHub Analytics
 
-[![nonakayasuo's GitHub stats](https://github-readme-stats.vercel.app/api?username=nonakayasuo&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/output/stats-en-dark.svg" />
+    <img alt="GitHub stats" src="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/output/stats-en-light.svg" width="49%" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/output/langs-en-dark.svg" />
+    <img alt="Top languages" src="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/output/langs-en-light.svg" width="49%" />
+  </picture>
+</div>
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nonakayasuo&langs_count=8&hide=html,css)](https://github.com/anuraghazra/github-readme-stats)
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=nonakayasuo&theme=onedark&column=7&margin-w=15&margin-h=15)](https://github.com/ryo-ma/github-profile-trophy)
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/output/activity-en-dark.svg" />
+    <img alt="Activity in the past year" src="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/output/activity-en-light.svg" />
+  </picture>
+</div>

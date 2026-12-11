@@ -1,0 +1,16 @@
+{
+  "name": "readme-cards",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "static": "bun build.ts static",
+    "stats": "bun build.ts stats"
+  },
+  "dependencies": {
+    "simple-icons": "^16.40.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5"
+  }
+}

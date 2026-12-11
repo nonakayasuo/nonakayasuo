@@ -1,0 +1,57 @@
+name: README cards
+
+# GitHub の数字から README のカード（記録・言語・活動）を作り、output ブランチに置く。
+# 非公開リポジトリの分も数えるときは、リポジトリの Secret に STATS_TOKEN（本人の読み取り専用 PAT）を入れる。
+# 入れなければ GITHUB_TOKEN で、公開リポジトリの分だけになる。
+
+on:
+  schedule:
+    - cron: "17 21 * * *" # 毎朝 6:17（日本時間）
+  push:
+    branches: [main]
+    paths:
+      - "cards/**"
+      - ".github/workflows/readme-cards.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: readme-cards
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build cards
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Run actions/checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4
+      - name: Run oven-sh/setup-bun
+        uses: oven-sh/setup-bun@4bc047ad259df6fc24a6c9b0f9a0cb08cf17fbe5 # v2
+      - name: Install
+        working-directory: cards
+        run: bun install --frozen-lockfile
+      - name: Check static assets are up to date
+        working-directory: cards
+        run: |
+          bun build.ts static
+          git diff --exit-code -- ../assets || { echo "assets/ が古いので cards で bun build.ts static を実行してコミットしてください"; exit 1; }
+      - name: Build cards
+        working-directory: cards
+        env:
+          STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: bun build.ts stats "$RUNNER_TEMP/cards"
+      - name: Push to output branch
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          cd "$RUNNER_TEMP/cards"
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "Update README cards"
+          git push -qf "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
