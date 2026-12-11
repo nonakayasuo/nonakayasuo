@@ -5,17 +5,15 @@
   </picture>
 </div>
 
-![profile-views-counter](https://komarev.com/ghpvc/?username=nonakayasuo&color=green)
-
 English | [日本語](README.md)
 
-# 🌱 Basic Information
+# About
 
 - [The Asahi Shimbun Company](https://www.asahi.com/) Employee
 - Freelance Engineer
 - Currently developing [NewsLingua](https://newslingua.net/) (for practical use as well)
 
-# 🚀 My Skill
+# Skills
 
 <div align="center">
   <picture>
@@ -24,21 +22,16 @@ English | [日本語](README.md)
   </picture>
 </div>
 
-# 💼 My Resume
+# Links
 
-- [Site](https://nonakayasuo.github.io/nonakayasuo/README.en.html)
-- [PDF](https://github.com/nonakayasuo/nonakayasuo/releases/latest/download/README.pdf)
+| Type | Links |
+| --- | --- |
+| Website | [nonakayasuo.com](https://nonakayasuo.com/en/) |
+| Resume | [Web](https://nonakayasuo.github.io/nonakayasuo/README.en.html) · [PDF](https://github.com/nonakayasuo/nonakayasuo/releases/latest/download/README.pdf) |
+| Writing | [note](https://note.com/nonaka_yasuo) · [Qiita](https://qiita.com/nonakayasuo) |
+| Contact | [LinkedIn](https://www.linkedin.com/in/yasuo-nonaka/) |
 
-# 📘 My Blog
-
-- [note](https://note.com/nonaka_yasuo)
-- [Qiita](https://qiita.com/nonakayasuo)
-
-# 📨 Contact
-
-- [LinkedIn](https://www.linkedin.com/in/yasuo-nonaka/)
-
-# 📊 GitHub Analytics
+# GitHub
 
 <div align="center">
   <picture>
