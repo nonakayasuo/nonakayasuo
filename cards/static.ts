@@ -78,9 +78,11 @@ export const groups: Group[] = [
     items: [
       { slug: "git", name: "Git" },
       { slug: "github", name: "GitHub" },
+      { slug: "gitlab", name: "GitLab" },
       { slug: "githubactions", name: "Actions" },
       { slug: "figma", name: "Figma" },
       { slug: "notion", name: "Notion" },
+      { slug: "redmine", name: "Redmine" },
       { slug: "sentry", name: "Sentry" },
       { slug: "datadog", name: "Datadog" },
       { slug: "pytest", name: "Pytest" },
