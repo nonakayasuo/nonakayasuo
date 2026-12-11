@@ -36,26 +36,25 @@ English | [日本語](README.md)
 
 # 📨 Contact
 
-- [Linkedin](https://www.linkedin.com/in/yasuo-nonaka/)
-- [Wantedly](https://www.wantedly.com/id/yasuo_nonaka_c)
+- [LinkedIn](https://www.linkedin.com/in/yasuo-nonaka/)
 
 # 📊 GitHub Analytics
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/output/stats-en-dark.svg" />
-    <img alt="GitHub stats" src="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/output/stats-en-light.svg" width="49%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/refs/heads/output/stats-en-dark.svg" />
+    <img alt="GitHub stats" src="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/refs/heads/output/stats-en-light.svg" width="49%" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/output/langs-en-dark.svg" />
-    <img alt="Top languages" src="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/output/langs-en-light.svg" width="49%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/refs/heads/output/langs-en-dark.svg" />
+    <img alt="Top languages" src="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/refs/heads/output/langs-en-light.svg" width="49%" />
   </picture>
 </div>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/output/activity-en-dark.svg" />
-    <img alt="Activity in the past year" src="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/output/activity-en-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/refs/heads/output/activity-en-dark.svg" />
+    <img alt="Activity in the past year" src="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/refs/heads/output/activity-en-light.svg" />
   </picture>
 </div>
 

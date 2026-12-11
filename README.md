@@ -43,26 +43,25 @@
 
 # 📨 お問い合わせ
 
-- [Linkedin](https://www.linkedin.com/in/yasuo-nonaka/)
-- [Wantedly](https://www.wantedly.com/id/yasuo_nonaka_c)
+- [LinkedIn](https://www.linkedin.com/in/yasuo-nonaka/)
 
 # 📊 GitHub Analytics
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/output/stats-ja-dark.svg" />
-    <img alt="GitHub の記録" src="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/output/stats-ja-light.svg" width="49%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/refs/heads/output/stats-ja-dark.svg" />
+    <img alt="GitHub の記録" src="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/refs/heads/output/stats-ja-light.svg" width="49%" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/output/langs-ja-dark.svg" />
-    <img alt="よく書く言語" src="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/output/langs-ja-light.svg" width="49%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/refs/heads/output/langs-ja-dark.svg" />
+    <img alt="よく書く言語" src="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/refs/heads/output/langs-ja-light.svg" width="49%" />
   </picture>
 </div>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/output/activity-ja-dark.svg" />
-    <img alt="この 1 年の活動" src="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/output/activity-ja-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/refs/heads/output/activity-ja-dark.svg" />
+    <img alt="この 1 年の活動" src="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/refs/heads/output/activity-ja-light.svg" />
   </picture>
 </div>
 
