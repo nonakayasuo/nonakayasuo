@@ -34,10 +34,22 @@ if (cmd === "static") {
     for (const l of langs) await write(dir, `skills-${l}-${m}.svg`, skillsCard(l, palettes[m]));
   }
 } else if (cmd === "stats") {
-  const token = process.env.STATS_TOKEN || process.env.GITHUB_TOKEN;
-  if (!token) throw new Error("STATS_TOKEN か GITHUB_TOKEN を設定してください");
+  // STATS_TOKEN が使えなければ（期限切れ・貼り間違い）、GITHUB_TOKEN の公開分だけで作る
+  const tokens = [process.env.STATS_TOKEN, process.env.GITHUB_TOKEN].filter((t): t is string => !!t);
+  if (!tokens.length) throw new Error("STATS_TOKEN か GITHUB_TOKEN を設定してください");
   const dir = outArg ?? join(import.meta.dir, "out");
-  const s = await fetchStats(token, LOGIN, EXCLUDE_LANGS);
+  let s: Awaited<ReturnType<typeof fetchStats>> | undefined;
+  for (const [i, token] of tokens.entries()) {
+    try {
+      s = await fetchStats(token, LOGIN, EXCLUDE_LANGS);
+      break;
+    } catch (e) {
+      if (i === tokens.length - 1) throw e;
+      // Actions の画面に黄色の警告として出る
+      console.log(`::warning::STATS_TOKEN が使えないので、公開リポジトリの分だけで作ります（${(e as Error).message.slice(0, 120)}）`);
+    }
+  }
+  if (!s) throw new Error("unreachable");
   for (const m of modes)
     for (const l of langs) {
       await write(dir, `stats-${l}-${m}.svg`, statsCard(s, l, palettes[m]));
