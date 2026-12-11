@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="40" viewBox="0 0 900 40" role="presentation">
+<defs>
+<g id="s"><circle r="19.5" fill="#161513"/><circle r="14.5"/><circle r="9.5"/><circle r="4.5"/></g>
+<pattern id="seigaiha" width="40" height="20" patternUnits="userSpaceOnUse" y="6">
+<g fill="none" stroke="#3d3934" stroke-width="1">
+<use href="#s" x="20" y="-10"/><use href="#s" x="0" y="0"/><use href="#s" x="40" y="0"/><use href="#s" x="20" y="10"/><use href="#s" x="0" y="20"/><use href="#s" x="40" y="20"/><use href="#s" x="20" y="30"/>
+</g>
+</pattern>
+</defs>
+<rect width="900" height="40" fill="#161513"/>
+<rect y="6" width="900" height="33" fill="url(#seigaiha)"/>
+<rect y="0" width="900" height="3" fill="#ece6da"/>
+<rect y="5" width="900" height="1" fill="#ece6da"/>
+<rect y="39" width="900" height="1" fill="#ece6da"/>
+</svg>

@@ -1,3 +1,10 @@
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+    <img alt="" src="./assets/header-light.svg" width="100%" />
+  </picture>
+</div>
+
 ![profile-views-counter](https://komarev.com/ghpvc/?username=nonakayasuo&color=green)
 
 English | [日本語](README.md)
@@ -49,5 +56,12 @@ English | [日本語](README.md)
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/output/activity-en-dark.svg" />
     <img alt="Activity in the past year" src="https://raw.githubusercontent.com/nonakayasuo/nonakayasuo/output/activity-en-light.svg" />
+  </picture>
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+    <img alt="" src="./assets/footer-light.svg" width="100%" />
   </picture>
 </div>

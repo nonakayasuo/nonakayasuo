@@ -1,12 +1,12 @@
 // 使い方:
-//   bun build.ts static              → ../assets/ にスキルと挨拶の SVG を書く（main にコミットする）
+//   bun build.ts static              → ../assets/ にスキル・挨拶・上下の帯の SVG を書く（main にコミットする）
 //   bun build.ts stats <出力先>       → GitHub のデータからカードを書く（Actions が output ブランチへ置く）
 //     トークンは STATS_TOKEN か GITHUB_TOKEN。非公開リポジトリも数えるなら本人の PAT を STATS_TOKEN に
 import { mkdir } from "node:fs/promises";
 import { join } from "node:path";
 import { activityCard, langsCard, statsCard } from "./cards.ts";
 import { fetchStats } from "./github.ts";
-import { skillsCard, typingCard } from "./static.ts";
+import { bandCard, skillsCard, typingCard } from "./static.ts";
 import { palettes, type Lang, type Mode } from "./theme.ts";
 
 const LOGIN = "nonakayasuo";
@@ -28,6 +28,8 @@ if (cmd === "static") {
   const dir = join(import.meta.dir, "..", "assets");
   for (const m of modes) {
     await write(dir, `typing-${m}.svg`, typingCard(GREETING, palettes[m]));
+    await write(dir, `header-${m}.svg`, bandCard("header", m, palettes[m]));
+    await write(dir, `footer-${m}.svg`, bandCard("footer", m, palettes[m]));
     for (const l of langs) await write(dir, `skills-${l}-${m}.svg`, skillsCard(l, palettes[m]));
   }
 } else if (cmd === "stats") {
