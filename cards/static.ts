@@ -2,7 +2,8 @@
 import * as si from "simple-icons";
 import { esc, fontBody, fontDisplay, fontMono, frame, type Lang, type Palette } from "./theme.ts";
 
-type Item = { slug?: string; name: string; short?: string };
+type Item = { slug?: string; name: string | Record<Lang, string>; short?: string };
+const nameOf = (it: Item, lang: Lang) => (typeof it.name === "string" ? it.name : it.name[lang]);
 type Group = { ja: string; en: string; items: Item[] };
 
 // slug は simple-icons の名前。simple-icons にないもの（ブランドの都合で外されたもの）は short を丸に入れて描く
@@ -100,6 +101,22 @@ export const groups: Group[] = [
       { slug: "claude", name: "Claude Code" },
       { slug: "modelcontextprotocol", name: "MCP" },
       { slug: "cursor", name: "Cursor" },
+      { slug: "githubcopilot", name: "GitHub Copilot" },
+      { name: "Codex", short: "Cx" },
+      { name: "MS Copilot", short: "MC" },
+    ],
+  },
+  {
+    // 役割（ソフトスキル）はブランドのアイコンがないので、丸に一字（家紋のような二重の輪）で描く
+    ja: "役割",
+    en: "Roles",
+    items: [
+      { name: { ja: "PM", en: "Project Mgmt" }, short: "管" },
+      { name: { ja: "テックリード", en: "Tech Lead" }, short: "導" },
+      { name: { ja: "要件定義", en: "Requirements" }, short: "要" },
+      { name: { ja: "スクラム", en: "Scrum" }, short: "組" },
+      { name: { ja: "講師", en: "Instructor" }, short: "講" },
+      { name: { ja: "メンター", en: "Mentor" }, short: "伴" },
     ],
   },
 ];
@@ -119,7 +136,8 @@ function icon(item: Item, cx: number, cy: number, size: number, p: Palette) {
   }
   // 丸に字: 外の輪と内の細い輪の二重
   const r = size / 2;
-  const fs = (item.short ?? "").length >= 3 ? 10 : 13;
+  const short = item.short ?? "";
+  const fs = /^[\u3000-\u9fff]$/.test(short) ? 11.5 : short.length >= 3 ? 10 : 13;
   return (
     `<circle cx="${cx}" cy="${cy}" r="${r - 1}" fill="none" stroke="${p.ink}" stroke-width="2"/>` +
     `<circle cx="${cx}" cy="${cy}" r="${r - 4.5}" fill="none" stroke="${p.ink}" stroke-width="0.8"/>` +
@@ -150,7 +168,7 @@ export function skillsCard(lang: Lang, p: Palette) {
           const ry = gy + Math.floor(i / perRow) * rowH;
           return (
             icon(it, cx, ry + 30, 28, p) +
-            `<text x="${cx}" y="${ry + 64}" font-family="${fontBody}" font-size="11" fill="${p.inkSoft}" text-anchor="middle">${esc(it.name)}</text>`
+            `<text x="${cx}" y="${ry + 64}" font-family="${fontBody}" font-size="11" fill="${p.inkSoft}" text-anchor="middle">${esc(nameOf(it, lang))}</text>`
           );
         })
         .join("");
@@ -158,7 +176,7 @@ export function skillsCard(lang: Lang, p: Palette) {
     })
     .join("");
   const title = lang === "ja" ? "スキル" : "Skills";
-  const aria = `${title}: ${groups.map((g) => `${g[lang]} — ${g.items.map((i) => i.name).join(", ")}`).join("; ")}`;
+  const aria = `${title}: ${groups.map((g) => `${g[lang]} — ${g.items.map((i) => nameOf(i, lang)).join(", ")}`).join("; ")}`;
   return frame({ w, h, p, title: "", label: aria, body });
 }
 
