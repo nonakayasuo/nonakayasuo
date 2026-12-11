@@ -20,7 +20,7 @@ English | [日本語](README.md)
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-en-dark.svg" />
-    <img alt="Skills: Python, TypeScript, React, Next.js, FastAPI, Rails, Google Cloud, Docker, LangChain, Claude Code, MCP and more" src="./assets/skills-en-light.svg" />
+    <img alt="Skills: Python, TypeScript, Go, React, Next.js, FastAPI, Rails, AWS, Google Cloud, Azure, Docker, LangChain, Claude Code, MCP and more" src="./assets/skills-en-light.svg" />
   </picture>
 </div>
 

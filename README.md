@@ -27,7 +27,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-ja-dark.svg" />
-    <img alt="スキル: Python, TypeScript, React, Next.js, FastAPI, Rails, Google Cloud, Docker, LangChain, Claude Code, MCP など" src="./assets/skills-ja-light.svg" />
+    <img alt="スキル: Python, TypeScript, Go, React, Next.js, FastAPI, Rails, AWS, Google Cloud, Azure, Docker, LangChain, Claude Code, MCP など" src="./assets/skills-ja-light.svg" />
   </picture>
 </div>
 
