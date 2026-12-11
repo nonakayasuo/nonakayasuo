@@ -17,8 +17,9 @@ description: フルスタックエンジニア（東京）。Python / TypeScript
 | 名前     | 野中 康生(のなか やすお)                                |
 | 生年月日 | 1993 年 7 月 4 日                                       |
 | 居住地   | 東京都                                                  |
-| 最終学歴 | 立命館大学大学院 経営学研究科 企業経営専攻 修了         |
-| 資格     | 普通自動車第一種運転免許、証券アナリスト、日商簿記 2 級 |
+| 学歴     | 2013 年〜2016 年 立命館アジア太平洋大学（APU） 国際経営学部 国際経営学科 卒業<br>2016 年〜2018 年 立命館大学大学院 経営学研究科 企業経営専攻 修了<br>2027 年 4 月 東京科学大学 環境・社会理工学院 技術経営専門職学位課程（MOT） 入学予定 |
+| 資格     | 普通自動車第一種運転免許、日本証券アナリスト協会認定アナリスト（CMA®）、日商簿記 2 級 |
+| 語学     | 日本語（母語）、英語（業務で読み書き）、中国語（初級・学習中） |
 
 ---
 
@@ -37,7 +38,7 @@ AI 技術の活用、アーキテクチャ設計、チームの技術支援に�
 
 フロントエンドからバックエンド、クラウド基盤設計・構築、AI エージェント開発まで一貫して対応できるフルスタックエンジニアです。Python・TypeScript を軸に 8 年以上の開発経験を持ち、大手製造業向け AI SaaS 開発では LangChain / LangGraph / MCP を活用した RAG システムの設計・開発を Tech Lead として主導しました。
 
-技術面では、AWS（EC2・Lambda・ECS・CDK など）や Google Cloud（Cloud Run・GKE）を用いたインフラ設計・運用、Next.js・AngularJS・Vue.js によるフロントエンド実装、FastAPI・Flask によるバックエンド開発まで一貫して対応しています。さらに Cursor・Claude Code など最新の AI 開発ツールも積極的に活用しています。
+技術面では、AWS（EC2・Lambda・ECS・CDK など）や Google Cloud（Cloud Run・GKE）を用いたインフラ設計・運用、Next.js・Angular・Vue.js によるフロントエンド実装、FastAPI・Flask によるバックエンド開発まで一貫して対応しています。さらに Cursor・Claude Code など最新の AI 開発ツールも積極的に活用しています。
 
 業務においては、単に要件に応えるだけでなく、プロジェクト全体のアーキテクチャを俯瞰しながら技術的な課題を先回りして解決することを意識しています。チームの Tech Lead としてメンバーの技術支援やコードレビュー、設計判断にも携わり、開発品質と生産性の向上に貢献してきました。
 
@@ -62,13 +63,13 @@ AI 技術の活用、アーキテクチャ設計、チームの技術支援に�
 | カテゴリ              | 技術・ツール                                                                                                                                                             |
 | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | **言語**              | Python（6 年）、TypeScript（6 年半）、Dart、PHP、Ruby                                                                                                                    |
-| **フレームワーク**    | FastAPI、Flask、React.js、Next.js、Vue.js、AngularJS、Laravel、Ruby on Rails、Flutter                                                                                    |
+| **フレームワーク**    | FastAPI、Flask、React.js、Next.js、Vue.js、Angular、Laravel、Ruby on Rails、Flutter                                                                                    |
 | **AI / LLM**          | LangChain、LangGraph、LangSmith、MCP、Agent Skill、OpenAI API、Azure OpenAI API                                                                                          |
 | **AI 開発ツール**     | Cursor、Claude Code                                                                                                                                                      |
 | **AWS**               | API Gateway、Bedrock、CDK、CloudFormation、CloudFront、CodeBuild、CodePipeline、EC2、ECS、S3、Lambda、RDS、DynamoDB、Batch、Glue、ECR、EMR、CloudWatch、Athena、SES、SQS |
 | **Google Cloud**      | Cloud Build、Cloud Pub/Sub、Cloud Run、GKE                                                                                                                               |
 | **RDB**               | MySQL、PostgreSQL（pgvector）                                                                                                                                            |
-| **SaaS / PaaS**       | CircleCI、Firebase、Firestore、GitHub、GitHub Action                                                                                                                     |
+| **SaaS / PaaS**       | CircleCI、Firebase、Firestore、GitHub、GitHub Actions                                                                                                                    |
 | **インフラ / DevOps** | Docker、Terraform、Datadog、Sentry                                                                                                                                       |
 | **通信プロトコル**    | GraphQL、gRPC、REST                                                                                                                                                      |
 | **ORM / ライブラリ**  | SQLAlchemy、Prisma、RSpec                                                                                                                                                |
@@ -286,7 +287,7 @@ AI 技術の活用、アーキテクチャ設計、チームの技術支援に�
         ・全体 x 10人<br>
         <b>【ステークホルダー】</b>クライアント x 1社<br><br>
         <b>【言語・フレームワーク】</b><br>
-        ・フロントエンド：TypeScript + AngularJS / HTML + SCSS + TailwindCSS<br>
+        ・フロントエンド：TypeScript + Angular / HTML + SCSS + TailwindCSS<br>
         ・バックエンド：Python + FastAPI / Ruby on Rails<br><br>
         <b>【インフラ】</b>AWS<br>
         <b>【通信プロトコル】</b>REST<br><br>
@@ -294,7 +295,7 @@ AI 技術の活用、アーキテクチャ設計、チームの技術支援に�
         <b>【主な業務】</b><br>
         企業向けに 1on1 ミーティングを支援する Web アプリケーションを開発。新規機能の実装、UI/UX 改善、運用保守を担当し、バックエンドとフロントエンドの両方をフルスタックエンジニアとして対応。<br><br>
         <b>【チームでの役割】</b><br>
-        ・フロントエンド開発：TypeScript + AngularJS を使用し、新規機能の設計・開発および既存機能の改善を担当<br>
+        ・フロントエンド開発：TypeScript + Angular を使用し、新規機能の設計・開発および既存機能の改善を担当<br>
         ・UI/UX 設計：Tailwind CSS および SCSS を活用して効率的かつ一貫性のあるデザインシステムを構築<br>
         ・バックエンド開発：主に Python + FastAPI で新機能を開発し、Ruby on Rails を用いて既存機能の運用保守を実施<br>
         ・運用管理：AWS CloudWatch でログ監視、Sentry でエラー監視・管理し、迅速な障害対応と問題解決を実現<br><br>
@@ -611,6 +612,13 @@ AI 技術の活用、アーキテクチャ設計、チームの技術支援に�
     </tr>
   </tbody>
 </table>
+---
+
+## 個人開発
+
+- **[NewsLingua](https://newslingua.net/)**：ニュースを読みながら語学を学べるサービス。6 言語以上に対応し、AI が単語の意味と使い方を文脈ごとに解説する
+- **[yurudoku](https://github.com/nonakayasuo/yurudoku)**：ニュースレターやブログを読みやすくするブラウザ拡張（読み上げ・文字の調整・しおり）。MIT ライセンスで公開し、CI で WCAG 2.2 AA を検査している
+
 ---
 
 ## 趣味
