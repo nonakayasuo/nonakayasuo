@@ -33,6 +33,7 @@
 
 | 種類 | リンク |
 | --- | --- |
+| サイト | [nonakayasuo.com](https://nonakayasuo.com/) |
 | 職務経歴書 | [サイト版](https://nonakayasuo.github.io/nonakayasuo/)・[PDF 版](https://github.com/nonakayasuo/nonakayasuo/releases/latest/download/README.pdf) |
 | 書いたもの | [note](https://note.com/nonaka_yasuo)・[Qiita](https://qiita.com/nonakayasuo) |
 | 連絡先 | [LinkedIn](https://www.linkedin.com/in/yasuo-nonaka/) |

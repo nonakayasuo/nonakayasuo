@@ -26,6 +26,7 @@ English | [日本語](README.md)
 
 | Type | Links |
 | --- | --- |
+| Website | [nonakayasuo.com](https://nonakayasuo.com/en/) |
 | Resume | [Web](https://nonakayasuo.github.io/nonakayasuo/README.en.html) · [PDF](https://github.com/nonakayasuo/nonakayasuo/releases/latest/download/README.pdf) |
 | Writing | [note](https://note.com/nonaka_yasuo) · [Qiita](https://qiita.com/nonakayasuo) |
 | Contact | [LinkedIn](https://www.linkedin.com/in/yasuo-nonaka/) |
