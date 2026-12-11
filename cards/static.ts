@@ -17,6 +17,7 @@ export const groups: Group[] = [
       { slug: "dart", name: "Dart" },
       { slug: "php", name: "PHP" },
       { slug: "ruby", name: "Ruby" },
+      { slug: "go", name: "Go" },
     ],
   },
   {
@@ -31,6 +32,9 @@ export const groups: Group[] = [
       { slug: "css", name: "CSS" },
       { slug: "sass", name: "Sass" },
       { slug: "tailwindcss", name: "Tailwind" },
+      { slug: "angular", name: "Angular" },
+      { slug: "astro", name: "Astro" },
+      { slug: "flutter", name: "Flutter" },
     ],
   },
   {
@@ -41,6 +45,9 @@ export const groups: Group[] = [
       { slug: "flask", name: "Flask" },
       { slug: "rubyonrails", name: "Rails" },
       { slug: "laravel", name: "Laravel" },
+      { slug: "graphql", name: "GraphQL" },
+      { slug: "prisma", name: "Prisma" },
+      { slug: "bun", name: "Bun" },
     ],
   },
   {
@@ -52,6 +59,7 @@ export const groups: Group[] = [
       { slug: "docker", name: "Docker" },
       { slug: "kubernetes", name: "Kubernetes" },
       { slug: "terraform", name: "Terraform" },
+      { name: "Azure", short: "Az" },
     ],
   },
   {
@@ -61,6 +69,7 @@ export const groups: Group[] = [
       { slug: "mysql", name: "MySQL" },
       { slug: "postgresql", name: "PostgreSQL" },
       { slug: "firebase", name: "Firebase" },
+      { name: "DynamoDB", short: "DDB" },
     ],
   },
   {
@@ -71,6 +80,10 @@ export const groups: Group[] = [
       { slug: "github", name: "GitHub" },
       { slug: "githubactions", name: "Actions" },
       { slug: "figma", name: "Figma" },
+      { slug: "notion", name: "Notion" },
+      { slug: "sentry", name: "Sentry" },
+      { slug: "datadog", name: "Datadog" },
+      { slug: "pytest", name: "Pytest" },
     ],
   },
   {
@@ -118,18 +131,24 @@ export function skillsCard(lang: Lang, p: Palette) {
   const top = 76;
   const labelW = 176;
   const colW = (w - 48 - labelW) / 8;
-  const h = top + groups.length * rowH + 8;
+  // 1 行に 8 個まで。多い欄は次の行に折り返す
+  const perRow = 8;
+  const rowsOf = (g: Group) => Math.ceil(g.items.length / perRow);
+  const h = top + groups.reduce((a, g) => a + rowsOf(g) * rowH, 0) + 8;
+  let y = top;
   const body = groups
     .map((g, gi) => {
-      const y = top + gi * rowH;
-      const rule = gi > 0 ? `<rect x="24" y="${y}" width="${w - 48}" height="1" fill="${p.rule}"/>` : "";
-      const head = `<text x="24" y="${y + rowH / 2 + 5}" font-family="${fontDisplay}" font-size="15" font-weight="600" fill="${p.ink}" letter-spacing="0.04em">${esc(g[lang])}</text>`;
+      const gy = y;
+      y += rowsOf(g) * rowH;
+      const rule = gi > 0 ? `<rect x="24" y="${gy}" width="${w - 48}" height="1" fill="${p.rule}"/>` : "";
+      const head = `<text x="24" y="${gy + rowH / 2 + 5}" font-family="${fontDisplay}" font-size="15" font-weight="600" fill="${p.ink}" letter-spacing="0.04em">${esc(g[lang])}</text>`;
       const items = g.items
         .map((it, i) => {
-          const cx = 24 + labelW + colW * i + colW / 2;
+          const cx = 24 + labelW + colW * (i % perRow) + colW / 2;
+          const ry = gy + Math.floor(i / perRow) * rowH;
           return (
-            icon(it, cx, y + 30, 28, p) +
-            `<text x="${cx}" y="${y + 64}" font-family="${fontBody}" font-size="11" fill="${p.inkSoft}" text-anchor="middle">${esc(it.name)}</text>`
+            icon(it, cx, ry + 30, 28, p) +
+            `<text x="${cx}" y="${ry + 64}" font-family="${fontBody}" font-size="11" fill="${p.inkSoft}" text-anchor="middle">${esc(it.name)}</text>`
           );
         })
         .join("");
