@@ -616,6 +616,7 @@ AI 技術の活用、アーキテクチャ設計、チームの技術支援に�
 
 ## 個人開発
 
+- **[research-desk](https://github.com/nonakayasuo/research-desk)**：分野を問わず使える研究用の受け箱。OpenAlex と arXiv から論文を集め、ライブラリにまとめ、論文どうしのつながりを図にする。MIT ライセンスで公開している
 - **[NewsLingua](https://newslingua.net/)**：ニュースを読みながら語学を学べるサービス。6 言語以上に対応し、AI が単語の意味と使い方を文脈ごとに解説する
 - **[yurudoku](https://github.com/nonakayasuo/yurudoku)**：ニュースレターやブログを読みやすくするブラウザ拡張（読み上げ・文字の調整・しおり）。MIT ライセンスで公開し、CI で WCAG 2.2 AA を検査している
 

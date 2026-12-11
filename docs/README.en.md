@@ -37,8 +37,7 @@ I hold an M.A. in Business Administration and will start the MOT program at Inst
 
 ### The Asahi Shimbun Company — Software Engineer, Service Development Department (Jul 2026 – present)
 
-- Develop the shared CMS platform behind 30+ media sites in an in-house, AI-native engineering team of about 29 engineers
-- Contribute to the large-scale replacement of legacy systems
+- Develop the shared CMS platform behind 30+ media sites in an in-house, AI-native team of about 29 engineers, and contribute to replacing legacy systems
 
 ### Adixie Inc. — Tech Lead / Project Manager (Mar 2025 – Jun 2026)
 
@@ -79,6 +78,7 @@ I hold an M.A. in Business Administration and will start the MOT program at Inst
 
 ## Personal projects
 
+- **[research-desk](https://github.com/nonakayasuo/research-desk)** — Open-source (MIT) research inbox: collects papers (OpenAlex, arXiv), keeps a library, and maps how they connect
 - **[NewsLingua](https://newslingua.net/)** — News reader for learning 6+ languages, with AI explanations of words in context
 - **[yurudoku](https://github.com/nonakayasuo/yurudoku)** — Open-source (MIT) browser extension that makes newsletters easier to read; checked against WCAG 2.2 AA in CI
 
@@ -87,5 +87,5 @@ I hold an M.A. in Business Administration and will start the MOT program at Inst
 - **Institute of Science Tokyo** — Master of Technology and Innovation Management (MOT), starting Apr 2027
 - **Ritsumeikan University** — M.A. in Business Administration, 2016 – 2018
 - **Ritsumeikan Asia Pacific University (APU)** — BBA, College of International Management, 2013 – 2016
-- CMA® (Chartered Member Analyst, Securities Analysts Association of Japan); Bookkeeping Level 2 (JCCI)
+- CMA® (Chartered Member Analyst, SAAJ); Bookkeeping Level 2 (JCCI)
 - Japanese (native), English (working proficiency), Chinese (elementary, studying)
