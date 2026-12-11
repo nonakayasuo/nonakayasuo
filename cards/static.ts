@@ -130,7 +130,7 @@ function icon(item: Item, cx: number, cy: number, size: number, p: Palette) {
 export function skillsCard(lang: Lang, p: Palette) {
   const w = 900;
   const rowH = 80;
-  const top = 76;
+  const top = 32; // README の見出し「スキル」と重ならないよう、題は書かない
   const labelW = 176;
   const colW = (w - 48 - labelW) / 8;
   // 1 行に 8 個まで。多い欄は次の行に折り返す
@@ -159,7 +159,7 @@ export function skillsCard(lang: Lang, p: Palette) {
     .join("");
   const title = lang === "ja" ? "スキル" : "Skills";
   const aria = `${title}: ${groups.map((g) => `${g[lang]} — ${g.items.map((i) => i.name).join(", ")}`).join("; ")}`;
-  return frame({ w, h, p, title, label: aria, body });
+  return frame({ w, h, p, title: "", label: aria, body });
 }
 
 // 打ち込まれていく挨拶。等幅で字の幅を決め打ちし（textLength で合わせる）、切り抜きの幅を 1 字ずつ広げる

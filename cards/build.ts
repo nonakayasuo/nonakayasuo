@@ -10,7 +10,8 @@ import { bandCard, skillsCard, typingCard } from "./static.ts";
 import { palettes, type Lang, type Mode } from "./theme.ts";
 
 const LOGIN = "nonakayasuo";
-const EXCLUDE_LANGS = ["HTML", "CSS", "SCSS", "Jupyter Notebook"];
+// TeX は 2018 年の修論のリポジトリの分なので数えない
+const EXCLUDE_LANGS = ["HTML", "CSS", "SCSS", "Jupyter Notebook", "TeX"];
 const GREETING = ["Hey there! I'm nonakayasuo", "Full Stack Developer", "AI Engineer", "Always Learning New Things"];
 
 const modes: Mode[] = ["light", "dark"];
