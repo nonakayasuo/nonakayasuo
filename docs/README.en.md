@@ -37,7 +37,9 @@ I hold an M.A. in Business Administration and will start the MOT program at Inst
 
 ### The Asahi Shimbun Company — Software Engineer, Service Development Department (Jul 2026 – present)
 
-- Develop the shared CMS platform behind 30+ media sites in an in-house, AI-native team of about 29 engineers, and contribute to replacing legacy systems
+- Full-stack work on the CMS platform used by the company and its partner media (Next.js, Go with gRPC, legacy PHP), plus AWS infrastructure and release duty, in an in-house team of about 29 engineers; about 650 pull requests in the first six months
+- Migrated the recruiting site to a headless CMS with Next.js: data migration, editor extensions, accessibility fixes (alt text for 383 images, every finding from the site owner’s audits resolved), and support for an external security assessment
+- Moved CI from long-lived AWS keys to OIDC (17 workflows) and automated weekly EOL checks; built shared Claude Code skills for the team and a Claude API Slack bot that passed internal AI and security reviews
 
 ### Adixie Inc. — Tech Lead / Project Manager (Mar 2025 – Jun 2026)
 
