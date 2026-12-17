@@ -1,3 +1,4 @@
 node_modules
 .cache
 cards/out/
+docs/README.pdf
